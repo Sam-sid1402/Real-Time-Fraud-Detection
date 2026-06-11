@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Environment variables
+.env
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Data files
+data/raw/
+data/processed/
+
+# Temporary files
+tmp/
+temp/
+
+# IDE
+.idea/
+
+# Cache
+.cache/
+
+# SHAP outputs
+shap_values/
+plots/
+
+# OS files
+Thumbs.db
+
+result.md
